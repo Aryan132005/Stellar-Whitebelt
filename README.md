@@ -112,7 +112,7 @@ npm run preview
 ![Transaction success](./screenshots/Successful_Transaction.png)
 
 ### 4. Transaction result shown to user
-![Transaction result](./screenshots/Transaction_result.png)
+![Transaction result](./screenshots/Transaction_Result.png)
 
 ### 5. Explorer Verification Link
 https://stellar.expert/explorer/testnet/tx/14746980664229888#14746980664229889
